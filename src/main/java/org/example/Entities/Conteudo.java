@@ -11,10 +11,6 @@ public abstract class Conteudo {
 
     public abstract double calcularXp();
 
-
-    public Conteudo() {
-    }
-
     public String getTitulo() {
         return titulo;
     }
